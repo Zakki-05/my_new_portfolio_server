@@ -167,5 +167,48 @@
       "User-friendly interface"
     ],
     "order": 8
+  },
+  {
+    "id": "quizmaster-kbc",
+    "slug": "quizmaster-kbc",
+    "title": "QUIZMASTER KBC",
+    "subtitle": "Interactive Quiz Game Platform",
+    "category": "Interactive Web App",
+    "description": "A full-stack KBC-style interactive quiz web application with a frontend UI and a Python backend server for managing questions, gameplay, and scoring.",
+    "featured": false,
+    "flagship": false,
+    "status": "live",
+    "liveUrl": "https://quizmaster-kbc-zakki05.netlify.app/",
+    "frontendRepo": "https://github.com/Zakki-05/kbc-zakki05-ui",
+    "backendRepo": "https://github.com/Zakki-05/kbc-zakki05-server",
+    "technologies": ["JavaScript", "React.js", "Python", "REST API"],
+    "features": [
+      "Interactive KBC-style quiz gameplay",
+      "Separate frontend UI and Python backend server",
+      "Question progression and scoring",
+      "Responsive web interface"
+    ],
+    "order": 9
+  },
+  {
+    "id": "learning-management-system",
+    "slug": "learning-management-system",
+    "title": "Learning Management System",
+    "subtitle": "Library & Books Management Platform",
+    "category": "Educational Website",
+    "description": "A web-based learning and library management system for organizing and browsing books, tracking availability, and managing educational resources.",
+    "featured": false,
+    "flagship": false,
+    "status": "live",
+    "liveUrl": "https://library-management-zakki-05.onrender.com/books/",
+    "githubUrl": "https://github.com/Zakki-05/library-management-zakki-05",
+    "technologies": ["Python", "HTML", "CSS", "Web Development"],
+    "features": [
+      "Books catalog and browsing",
+      "Library resource management",
+      "Clean web interface",
+      "Live deployment on Render"
+    ],
+    "order": 10
   }
 ]
