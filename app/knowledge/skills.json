@@ -1,0 +1,72 @@
+[
+  {
+    "id": "languages",
+    "name": "Programming Languages",
+    "skills": [
+      { "name": "Python", "level": "proficient" },
+      { "name": "JavaScript", "level": "familiar" }
+    ]
+  },
+  {
+    "id": "frontend",
+    "name": "Frontend Development",
+    "skills": [
+      { "name": "HTML5", "level": "proficient" },
+      { "name": "CSS3", "level": "proficient" },
+      { "name": "React.js", "level": "familiar" },
+      { "name": "Tailwind CSS", "level": "familiar" },
+      { "name": "Responsive Web Design", "level": "familiar" }
+    ]
+  },
+  {
+    "id": "backend",
+    "name": "Backend Development",
+    "skills": [
+      { "name": "FastAPI", "level": "proficient" },
+      { "name": "Django", "level": "familiar" },
+      { "name": "REST API Development", "level": "proficient" },
+      { "name": "CRUD Operations", "level": "proficient" },
+      { "name": "Pydantic", "level": "proficient" },
+      { "name": "SQLAlchemy", "level": "familiar" }
+    ]
+  },
+  {
+    "id": "databases",
+    "name": "Databases",
+    "skills": [
+      { "name": "PostgreSQL", "level": "familiar" },
+      { "name": "MySQL", "level": "familiar" }
+    ]
+  },
+  {
+    "id": "auth",
+    "name": "Authentication & Security",
+    "skills": [
+      { "name": "JWT Authentication", "level": "familiar" },
+      { "name": "Password Hashing Concepts", "level": "familiar" },
+      { "name": "RBAC Concepts", "level": "familiar" }
+    ]
+  },
+  {
+    "id": "tools",
+    "name": "Developer Tools",
+    "skills": [
+      { "name": "Git", "level": "familiar" },
+      { "name": "GitHub", "level": "familiar" },
+      { "name": "VS Code", "level": "proficient" },
+      { "name": "Postman", "level": "familiar" }
+    ]
+  },
+  {
+    "id": "learning",
+    "name": "Currently Learning",
+    "skills": [
+      { "name": "Advanced Python", "level": "learning" },
+      { "name": "FastAPI Advanced Patterns", "level": "learning" },
+      { "name": "SQLAlchemy (Advanced)", "level": "learning" },
+      { "name": "Backend Architecture", "level": "learning" },
+      { "name": "TypeScript", "level": "learning" },
+      { "name": "System Design Fundamentals", "level": "learning" }
+    ]
+  }
+]

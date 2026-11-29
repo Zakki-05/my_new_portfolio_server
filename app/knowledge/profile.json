@@ -1,0 +1,25 @@
+# Portfolio knowledge — Profile
+{
+  "name": "Zakki",
+  "fullName": "Mohammad Zakki Adnaan P",
+  "title": "Python Backend Developer | Full Stack Developer",
+  "tagline": "Building practical solutions with code, curiosity, and continuous learning.",
+  "email": "zakkiadnan05@gmail.com",
+  "location": "Pernambut, Vellore District, Tamil Nadu, India",
+  "about": [
+    "I'm a BCA graduate and Python Backend Developer passionate about building web applications, REST APIs, and software solutions that solve real-world problems.",
+    "I have hands-on experience in frontend and backend development, working with Python, FastAPI, Django, React.js, JavaScript, and databases.",
+    "Currently working as a Backend Developer (Python) at Colan Infotech Pvt. Ltd. and pursuing my Online Master of Computer Applications (MCA) at SRM Institute of Science and Technology (SRMIST).",
+    "I'm continuously improving my backend development skills, exploring new technologies, and building practical projects to grow as a software engineer."
+  ],
+  "currentRole": "Backend Developer (Python)",
+  "currentCompany": "Colan Infotech Pvt. Ltd.",
+  "github": "https://github.com/Zakki-05",
+  "linkedin": "https://www.linkedin.com/in/mohammed-zakki-adnan-p/",
+  "portfolioUrl": "https://dev-zakki.vercel.app/",
+  "availability": {
+    "openToWork": true,
+    "openToFreelance": true,
+    "status": "Open to opportunities"
+  }
+}

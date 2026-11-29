@@ -1,0 +1,27 @@
+[
+  {
+    "id": "mca-srmist",
+    "degree": "Master of Computer Applications",
+    "field": "Computer Applications",
+    "institution": "SRM Institute of Science and Technology (SRMIST)",
+    "institutionUrl": "https://www.srmist.edu.in/",
+    "location": "Online",
+    "startYear": 2026,
+    "endYear": 2028,
+    "current": true,
+    "status": "pursuing",
+    "description": "Online MCA program focused on advanced computer science and software engineering concepts."
+  },
+  {
+    "id": "bca-islamiah",
+    "degree": "Bachelor of Computer Applications",
+    "field": "Computer Applications",
+    "institution": "Islamiah College (Autonomous), Vaniyambadi",
+    "location": "Vaniyambadi, Tamil Nadu",
+    "startYear": 2023,
+    "endYear": 2026,
+    "current": false,
+    "status": "completed",
+    "description": "Completed BCA with a focus on programming, web technologies, and software development."
+  }
+]

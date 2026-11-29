@@ -1,0 +1,66 @@
+[
+  {
+    "id": "colan-backend-dev",
+    "title": "Backend Developer (Python)",
+    "company": "Colan Infotech Pvt. Ltd.",
+    "location": "Pernambut, Tamil Nadu",
+    "startDate": "2026-10",
+    "endDate": null,
+    "current": true,
+    "type": "fulltime",
+    "description": "Working as a Python Backend Developer, learning and developing backend applications, APIs, database integrations, and server-side functionality. Currently undergoing initial training and working on practical development tasks to strengthen backend engineering skills.",
+    "responsibilities": [
+      "Python backend development",
+      "REST API development using FastAPI",
+      "Database integration and management",
+      "SQLAlchemy ORM implementation",
+      "Database design and CRUD operations",
+      "API testing using Postman",
+      "Pydantic request validation",
+      "Authentication and authorization concepts",
+      "Backend architecture learning",
+      "Git and GitHub version control",
+      "Debugging and problem-solving"
+    ],
+    "technologies": ["Python", "FastAPI", "SQLAlchemy", "PostgreSQL", "Pydantic", "Postman", "Git"]
+  },
+  {
+    "id": "colan-intern",
+    "title": "Full Stack Developer Intern",
+    "company": "Colan Infotech Pvt. Ltd.",
+    "location": "Pernambut, Tamil Nadu",
+    "startDate": "prior-to-fulltime",
+    "endDate": "prior-to-fulltime",
+    "current": false,
+    "type": "internship",
+    "description": "Completed a four-month internship focused on full-stack web development, gaining hands-on experience across frontend and backend technologies.",
+    "responsibilities": [
+      "Frontend and backend development",
+      "Web development tasks",
+      "Application development workflows",
+      "Coding and debugging",
+      "Agile development practices",
+      "Team collaboration"
+    ],
+    "technologies": ["Python", "JavaScript", "React.js", "HTML", "CSS", "Git"]
+  },
+  {
+    "id": "aspirasys-intern",
+    "title": "Software Development Intern",
+    "company": "AspiraSys",
+    "location": "Pernambut, Tamil Nadu",
+    "startDate": "internship",
+    "endDate": "internship",
+    "current": false,
+    "type": "internship",
+    "description": "Completed an internship at AspiraSys, strengthening practical software development skills, collaborative coding, and real-world project building.",
+    "responsibilities": [
+      "Full-stack web development practice",
+      "Building practical software projects",
+      "Problem-solving and debugging",
+      "Team collaboration and code reviews",
+      "Version control with Git & GitHub"
+    ],
+    "technologies": ["Python", "JavaScript", "HTML", "CSS", "React.js", "Git"]
+  }
+]

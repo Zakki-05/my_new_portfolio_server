@@ -1,0 +1,43 @@
+services:
+  - type: web
+    name: zakki-portfolio-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: zakki-portfolio-db
+          property: connectionString
+      - key: ALLOWED_ORIGINS
+        value: https://dev-zakki.vercel.app
+      - key: GITHUB_USERNAME
+        value: Zakki-05
+      - key: GITHUB_TOKEN
+        sync: false
+      - key: LLM_PROVIDER
+        sync: false
+      - key: LLM_API_KEY
+        sync: false
+      - key: LLM_MODEL
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_USERNAME
+        sync: false
+      - key: SMTP_PASSWORD
+        sync: false
+      - key: CONTACT_RECIPIENT_EMAIL
+        value: zakkiadnan05@gmail.com
+      - key: ENABLE_ANALYTICS
+        value: "false"
+
+databases:
+  - name: zakki-portfolio-db
+    databaseName: zakki_portfolio
+    plan: free

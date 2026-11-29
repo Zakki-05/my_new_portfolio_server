@@ -1,0 +1,171 @@
+[
+  {
+    "id": "nexora-workforce",
+    "slug": "nexora-workforce",
+    "title": "Nexora Workforce",
+    "subtitle": "Employee Management System",
+    "category": "Employee Management System",
+    "description": "A comprehensive full-stack employee management system built with React and Python/FastAPI, featuring employee management, department management, attendance tracking, leave management, role-based access control, and dashboard analytics.",
+    "featured": true,
+    "flagship": true,
+    "status": "live",
+    "liveUrl": "https://nexora-technologies-zakki.vercel.app/",
+    "frontendRepo": "https://github.com/Zakki-05/Nexora_Technologies_UI",
+    "backendRepo": "https://github.com/Zakki-05/Nexora_Technologies_Server",
+    "technologies": ["React.js", "TypeScript", "FastAPI", "Python", "PostgreSQL", "SQLAlchemy", "Tailwind CSS"],
+    "features": [
+      "Employee management (add, edit, view, delete)",
+      "Department management and organization",
+      "Attendance tracking system",
+      "Leave management and approvals",
+      "Role-based access control",
+      "Dashboard analytics",
+      "REST API backend with FastAPI",
+      "PostgreSQL database integration"
+    ],
+    "order": 1
+  },
+  {
+    "id": "pernambut-hub",
+    "slug": "pernambut-hub",
+    "title": "Pernambut Hub",
+    "subtitle": "Community Problem-Solving Platform",
+    "category": "Community Platform",
+    "description": "A community platform designed to help local residents of Pernambut report community problems and bring attention to issues in the local area.",
+    "featured": true,
+    "flagship": false,
+    "status": "live",
+    "liveUrl": "https://pernambut-hub.onrender.com/",
+    "githubUrl": "https://github.com/Zakki-05/local-problems-reporter",
+    "technologies": ["Python", "Web Development"],
+    "features": [
+      "Community issue reporting",
+      "Problem tracking",
+      "User-friendly interface",
+      "Community-focused solution"
+    ],
+    "order": 2
+  },
+  {
+    "id": "jobflow",
+    "slug": "jobflow",
+    "title": "JobFlow",
+    "subtitle": "Job Application Tracking Platform",
+    "category": "Productivity Application",
+    "description": "A web application that helps job seekers organize their job applications and track application progress.",
+    "featured": true,
+    "flagship": false,
+    "status": "live",
+    "liveUrl": "https://jobflow-zakki-05.vercel.app/",
+    "frontendRepo": "https://github.com/Zakki-05/JobFlow-Frontend",
+    "technologies": ["React.js", "FastAPI", "Python"],
+    "features": [
+      "Job application management",
+      "Application status tracking",
+      "Organized job search workflow",
+      "Dashboard interface"
+    ],
+    "order": 3
+  },
+  {
+    "id": "expense-tracker",
+    "slug": "expense-tracker",
+    "title": "Expense Tracker",
+    "subtitle": "Personal Finance Application",
+    "category": "Personal Finance",
+    "description": "A personal finance application for tracking and managing expenses with organized financial records.",
+    "featured": false,
+    "flagship": false,
+    "status": "live",
+    "liveUrl": "https://expense-tracker-zakki.netlify.app/",
+    "technologies": ["JavaScript", "HTML", "CSS"],
+    "features": [
+      "Expense tracking",
+      "Expense management",
+      "Organized financial records",
+      "User-friendly interface"
+    ],
+    "order": 4
+  },
+  {
+    "id": "pernambut-connect",
+    "slug": "pernambut-connect",
+    "title": "Pernambut Connect",
+    "subtitle": "Community Connection Platform",
+    "category": "Community Platform",
+    "description": "A community-oriented digital platform designed to connect people in the Pernambut area.",
+    "featured": false,
+    "flagship": false,
+    "status": "live",
+    "liveUrl": "https://pernambut-connection.netlify.app/",
+    "frontendRepo": "https://github.com/Zakki-05/pernambut-connect-ui",
+    "backendRepo": "https://github.com/Zakki-05/pernambut-connect-server",
+    "technologies": ["React.js", "Python", "FastAPI", "PostgreSQL"],
+    "features": [
+      "Community connection platform",
+      "Local area digital network",
+      "Community engagement features"
+    ],
+    "order": 5
+  },
+  {
+    "id": "ecommerce-app",
+    "slug": "ecommerce-app",
+    "title": "E-Commerce Web Application",
+    "subtitle": "Shopping Platform",
+    "category": "E-Commerce",
+    "description": "An e-commerce web application featuring product presentation and modern UI design.",
+    "featured": false,
+    "flagship": false,
+    "status": "live",
+    "liveUrl": "https://techzone-e-commerce.netlify.app/",
+    "githubUrl": "https://github.com/Zakki-05/JS-project",
+    "technologies": ["Web Development", "Modern UI"],
+    "features": [
+      "Product presentation",
+      "Shopping website interface",
+      "Modern UI design"
+    ],
+    "order": 6
+  },
+  {
+    "id": "shoes-website",
+    "slug": "shoes-website",
+    "title": "Shoes Website",
+    "subtitle": "Frontend Development Practice",
+    "category": "Frontend Development",
+    "description": "A shoe shopping website created to practice responsive layouts and frontend development.",
+    "featured": false,
+    "flagship": false,
+    "status": "live",
+    "liveUrl": "https://shoes-920awbsll-zakki-05s-projects.vercel.app/",
+    "githubUrl": "https://github.com/Zakki-05/shoes",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "features": [
+      "Responsive product layouts",
+      "Product presentation design",
+      "Frontend development practice"
+    ],
+    "order": 7
+  },
+  {
+    "id": "al-huda-school",
+    "slug": "al-huda-school",
+    "title": "Al Huda Islamic School Website",
+    "subtitle": "Educational Institution Website",
+    "category": "Educational Website",
+    "description": "A website designed to present school information and educational services through a user-friendly interface.",
+    "featured": false,
+    "flagship": false,
+    "status": "live",
+    "liveUrl": "https://al-huda-islamich-school.netlify.app/",
+    "githubUrl": "https://github.com/Zakki-05/Al_Huda_1",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "features": [
+      "School information presentation",
+      "Educational services showcase",
+      "User-friendly interface"
+    ],
+    "order": 8
+  }
+]
