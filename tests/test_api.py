@@ -64,7 +64,7 @@ async def test_projects(client):
     assert res.status_code == 200
     data = res.json()
     assert isinstance(data, list)
-    assert len(data) == 8
+    assert len(data) == 10
 
 
 @pytest.mark.asyncio
